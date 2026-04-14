@@ -1,6 +1,6 @@
 {
   "name": "uwhmc-advocacy-dashboard",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Public Policy & Advocacy Dashboard for United Way of Harvey & Marion Counties. Tracks Kansas legislative bills, testimony, and community data aligned with UWHMC's 2026 policy agenda.",
   "private": true,
   "type": "module",

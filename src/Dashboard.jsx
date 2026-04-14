@@ -141,33 +141,42 @@ const POLICY_AGENDA = [
 ];
 
 const TESTIMONY = [
-  { bill: "SB 369", title: "Rental Transparency & Late Fee Reform", date: "January 30, 2026", position: "Proponent", type: "Written", committee: "Senate Commerce", category: "HOUSING", agendaLink: "Stable Housing for All", excerpt: "This bill makes the real cost of renting transparent, and it prevents late-fee practices that can quickly become punitive and destabilizing for working Kansans.", keyData: "43.4% of KS residents rent-burdened; Marion Co. 41.2% and Harvey Co. 33.4% below ALICE Survival Budget", status: "Hearing held Feb 3 & Feb 10" },
-  { bill: "SB 363", title: "Public Assistance Restrictions (Medicaid/SNAP/TANF)", date: "February 5, 2026", position: "Opponent", type: "Written", committee: "Senate Government Efficiency", category: "HEALTH", agendaLink: "Health Equity & Rural Health", excerpt: "SB 363 moves Kansas in the wrong direction. The most common 'waste' created by bills like this is not fraud. It's eligible people getting cut off because they miss a notice, can't get a document in time, or struggle to navigate complex systems.", keyData: "Marion Co: 16.9% child food insecurity; Harvey Co: 12.1% food insecurity, 18.1% child food insecurity", status: "Passed Senate; hearing in House Welfare Reform 3/10" },
-  { bill: "HB 2768", title: "Multiple Rent Payments & Lawful Income Recognition", date: "February 24, 2026", position: "Proponent", type: "Written", committee: "Senate Commerce", category: "HOUSING", agendaLink: "Stable Housing for All", excerpt: "Even when everyone is working in good faith and the goal is to get the rent paid on time, we have encountered landlords and payment systems that would not accept multiple payments or made third-party payments difficult to process.", keyData: "Companion to HB 2454; addresses real barriers faced in coordinating multi-source rental assistance", status: "Post-turnaround; still in play" },
-  { bill: "HB 2357", title: "Eviction Record Sealing for Housing Access", date: "March 13, 2026", position: "Proponent", type: "Verbal", committee: "Senate Commerce", category: "HOUSING", agendaLink: "Stable Housing for All", excerpt: "One of the biggest barriers we continue to see is that people are often unable to secure safe, stable housing because of lingering eviction records, even after they have worked to get back on their feet.", keyData: "38% of KS households below ALICE Threshold (12% below FPL + 26% ALICE)", status: "Senate Commerce hearing 3/13", videoUrl: "https://www.youtube.com/live/GUhdwSEYzGU?si=agyQVElBJMS22zvP" },
+  { bill: "SB 369", title: "Rental Transparency & Late Fee Reform", date: "January 30, 2026", position: "Proponent", type: "Written", committee: "Senate Commerce", category: "HOUSING", agendaLink: "Stable Housing for All", excerpt: "This bill makes the real cost of renting transparent, and it prevents late-fee practices that can quickly become punitive and destabilizing for working Kansans.", keyData: "43.4% of KS residents rent-burdened; Marion Co. 41.2% and Harvey Co. 33.4% below ALICE Survival Budget", status: "Did not advance past committee" },
+  { bill: "SB 363", title: "Public Assistance Restrictions (Medicaid/SNAP/TANF)", date: "February 5, 2026", position: "Opponent", type: "Written", committee: "Senate Government Efficiency", category: "HEALTH", agendaLink: "Health Equity & Rural Health", excerpt: "SB 363 moves Kansas in the wrong direction. The most common 'waste' created by bills like this is not fraud. It's eligible people getting cut off because they miss a notice, can't get a document in time, or struggle to navigate complex systems.", keyData: "Marion Co: 16.9% child food insecurity; Harvey Co: 12.1% food insecurity, 18.1% child food insecurity", status: "Contents moved to CCR HB 2731; sent to Governor" },
+  { bill: "HB 2768", title: "Multiple Rent Payments & Lawful Income Recognition", date: "February 24, 2026", position: "Proponent", type: "Written", committee: "Senate Commerce", category: "HOUSING", agendaLink: "Stable Housing for All", excerpt: "Even when everyone is working in good faith and the goal is to get the rent paid on time, we have encountered landlords and payment systems that would not accept multiple payments or made third-party payments difficult to process.", keyData: "Companion to HB 2454; addresses real barriers faced in coordinating multi-source rental assistance", status: "Did not advance this session" },
+  { bill: "HB 2357", title: "Eviction Record Sealing for Housing Access", date: "March 13, 2026", position: "Proponent", type: "Verbal", committee: "Senate Commerce", category: "HOUSING", agendaLink: "Stable Housing for All", excerpt: "One of the biggest barriers we continue to see is that people are often unable to secure safe, stable housing because of lingering eviction records, even after they have worked to get back on their feet.", keyData: "38% of KS households below ALICE Threshold (12% below FPL + 26% ALICE)", status: "Passed House 107-9; Senate hearing held 3/13; awaiting final disposition", videoUrl: "https://www.youtube.com/live/GUhdwSEYzGU?si=agyQVElBJMS22zvP" },
 ];
 
 const ACTIVE_BILLS = [
-  { bill: "Sub. for HB 2357", desc: "Automatic sealing of eviction court records to help renters access future housing", impact: "Positive", cat: "HOUSING", status: "Senate Commerce hearing 3/13", testified: true },
-  { bill: "HB 2454 / HB 2768", desc: "Require landlords to accept partial/multiple payments and count lawful income for housing qualification", impact: "Positive", cat: "HOUSING", status: "Post-turnaround; in play", testified: true },
-  { bill: "SB 369", desc: "Amends Landlord-Tenant Act: late fee caps, pre-rental disclosures, grace periods", impact: "Positive", cat: "HOUSING", status: "Hearings held Feb 3 & 10", testified: true },
-  { bill: "HB 2504 / SB 391", desc: "Prevents local governments from requiring landlords to accept housing assistance income", impact: "Negative", cat: "HOUSING", status: "Senate Commerce hearing 3/11" },
-  { bill: "SB 415", desc: "Strengthens tenant remedies when landlords make units uninhabitable (Consumer Protection Act)", impact: "Positive", cat: "HOUSING", status: "Awaiting Senate General Orders" },
-  { bill: "HB 2745", desc: "New limits on local property tax increases with state funding mechanism", impact: "Positive", cat: "HOUSING", status: "Senate Tax working bill" },
-  { bill: "SB 319", desc: "Property tax rebate when sale price significantly below appraised value", impact: "Positive", cat: "HOUSING", status: "Awaiting Senate General Orders" },
-  { bill: "HB 2099", desc: "Periodic inspections of subsidized rental properties for code violations", impact: "Positive", cat: "HOUSING", status: "Post-turnaround; in play" },
-  { bill: "HB 2619", desc: "Sales tax exemption for manufactured/mobile homes purchased by housing nonprofits", impact: "Positive", cat: "TAXES", status: "Post-turnaround; in play" },
-  { bill: "SB 363", desc: "Restricts Medicaid/SNAP/TANF eligibility: quarterly redeterminations, bans self-attestation, codifies federal restrictions", impact: "Negative", cat: "HEALTH", status: "Passed Senate; House Welfare Reform hearing 3/10", testified: true },
-  { bill: "SB 271", desc: "Fixes CHIP eligibility issue that could cause children to lose coverage", impact: "Positive", cat: "HEALTH", status: "Awaiting House General Orders" },
-  { bill: "SB 257 / HB 2375", desc: "Medicaid Expansion for Kansas adults", impact: "Positive", cat: "HEALTH", status: "In committee" },
-  { bill: "SB 387", desc: "Requires annual income verification for free school meals; burdens low-income families", impact: "Negative", cat: "FOOD", status: "House Education working bill 3/9" },
-  { bill: "S. Sub for HB 2004", desc: "Data-sharing agreements with federal government; could affect immigrant families", impact: "Negative", cat: "FOOD", status: "Conference committee" },
-  { bill: "SB 521", desc: "Tax credits for employer-supported child care contributions", impact: "Positive", cat: "CHILDCARE", status: "Senate Tax hearing 3/9" },
-  { bill: "SB 513", desc: "Direct child care subsidy payments to providers via new software", impact: "Positive", cat: "CHILDCARE", status: "Senate Ways & Means hearing 3/10" },
-  { bill: "SB 254", desc: "Prohibits undocumented residents from receiving state/local public benefits including in-state tuition", impact: "Negative", cat: "OTHER", status: "Conference committee 3/9" },
-  { bill: "SB 304 / HB 2790", desc: "State Treasurer sends new parents info about savings accounts", impact: "Positive", cat: "OTHER", status: "Awaiting Senate General Orders" },
-  { bill: "SB 343", desc: "Limits state funding for 'low-earning outcome' postsecondary programs", impact: "Negative", cat: "OTHER", status: "Post-turnaround; in play" },
-  { bill: "SB 406", desc: "Implements workforce Pell grants with state workforce development board requirements", impact: "Positive", cat: "OTHER", status: "Awaiting Senate General Orders" },
+  // HOUSING
+  { bill: "Sub. for HB 2357", desc: "Eviction record sealing (amended to 3-year expungement) and mediation requirements. House stripped automatic sealing of initial filings.", impact: "Positive", cat: "HOUSING", status: "Passed House 107-9 on 2/19; Senate hearing 3/13; awaiting final disposition", testified: true },
+  { bill: "HB 2454 / HB 2768", desc: "Require landlords to accept partial/multiple payments and count lawful income for housing qualification", impact: "Positive", cat: "HOUSING", status: "Did not advance this session", testified: true },
+  { bill: "SB 369", desc: "Amends Landlord-Tenant Act: late fee caps, pre-rental disclosures, grace periods", impact: "Positive", cat: "HOUSING", status: "Did not advance past committee", testified: true },
+  { bill: "HB 2634", desc: "Statewide habitability code — default standards for cities/counties lacking a housing code", impact: "Positive", cat: "HOUSING", status: "Stricken from calendar; dead for session" },
+  { bill: "HB 2504 / SB 391", desc: "Prevents local governments from requiring landlords to accept housing assistance income (Section 8, SSI, veteran benefits)", impact: "Negative", cat: "HOUSING", status: "Senate Commerce hearing 3/11; check final disposition" },
+  { bill: "SB 415", desc: "Strengthens tenant remedies when landlords make units uninhabitable (Consumer Protection Act)", impact: "Positive", cat: "HOUSING", status: "Check final disposition" },
+  { bill: "Sen. Sub. for HB 2745", desc: "Property tax funding limit (103% cap with protest petition). Repeals revenue-neutral rate hearings.", impact: "Positive", cat: "HOUSING", status: "Sent to Governor; likely veto — property tax unresolved at first adjournment" },
+  { bill: "SB 319", desc: "Property tax rebate when sale price significantly below appraised value", impact: "Positive", cat: "HOUSING", status: "Check final disposition" },
+  { bill: "HB 2099", desc: "Periodic inspections of subsidized rental properties for code violations", impact: "Positive", cat: "HOUSING", status: "Check final disposition" },
+  { bill: "HB 2619", desc: "Sales tax exemption for manufactured/mobile homes purchased by housing nonprofits", impact: "Positive", cat: "TAXES", status: "Check final disposition" },
+  // HEALTH CARE
+  { bill: "SB 363 → CCR HB 2731", desc: "Public assistance restrictions: quarterly Medicaid redeterminations, bans self-attestation, codifies federal restrictions. Conference added I/DD continuous eligibility protections.", impact: "Negative", cat: "HEALTH", status: "Sent to Governor Kelly — veto watch; override attempt likely", testified: true },
+  { bill: "SB 271", desc: "Fixes CHIP eligibility issue — corrects a 14-year error in state statute that could cause children to lose coverage", impact: "Positive", cat: "HEALTH", status: "Check final disposition (bipartisan priority)" },
+  { bill: "SB 257 / HB 2375", desc: "Medicaid Expansion for Kansas adults", impact: "Positive", cat: "HEALTH", status: "Did not advance this session" },
+  // FOOD
+  { bill: "SB 387", desc: "Requires annual income verification for free school meals; could undermine Community Eligibility Provision (CEP)", impact: "Negative", cat: "FOOD", status: "Check final disposition" },
+  { bill: "S. Sub for HB 2004", desc: "Federal data-sharing agreements (OIG/DCF). Now also contains HB 2731 data-sharing provisions.", impact: "Negative", cat: "FOOD", status: "Conference committee; check final disposition" },
+  { bill: "HB 2711", desc: "Gradually decreases state-level food sales tax if budget requirements are met", impact: "Positive", cat: "FOOD", status: "House Tax Committee vote 3/17; check final disposition" },
+  // CHILD CARE
+  { bill: "HB 2237", desc: "Expands employer child care tax credit — KAC-supported vehicle for child care investment", impact: "Positive", cat: "CHILDCARE", status: "KAC testified in support 3/17; check final disposition" },
+  { bill: "SB 521", desc: "Tax credits for employer-supported child care contributions", impact: "Positive", cat: "CHILDCARE", status: "Senate Tax hearing 3/9; may be folded into HB 2237" },
+  { bill: "SB 513", desc: "Direct child care subsidy payments to providers via new software", impact: "Positive", cat: "CHILDCARE", status: "Senate Ways & Means hearing 3/10; check final disposition" },
+  // OTHER / FISCAL
+  { bill: "SB 254", desc: "Prohibits undocumented residents from receiving state/local public benefits including in-state tuition", impact: "Negative", cat: "OTHER", status: "Check final disposition" },
+  { bill: "SB 304 / HB 2790", desc: "State Treasurer sends new parents info about savings accounts", impact: "Positive", cat: "OTHER", status: "Check final disposition" },
+  { bill: "SB 343", desc: "Limits state funding for 'low-earning outcome' postsecondary programs", impact: "Negative", cat: "OTHER", status: "Check final disposition" },
+  { bill: "SB 406", desc: "Implements workforce Pell grants with state workforce development board requirements", impact: "Positive", cat: "OTHER", status: "Check final disposition" },
+  { bill: "SB 328 / HB 2318", desc: "Flat income tax — single rate for all Kansans. Would limit state revenues for services long-term.", impact: "Negative", cat: "TAXES", status: "Both chambers passed versions; check if sent to Governor" },
 ];
 
 const COMMUNITY_DATA = [
@@ -484,7 +493,7 @@ export default function Dashboard() {
               <h1 style={{ margin: 0, fontSize: 22, fontWeight: 800, fontFamily: "var(--heading)", letterSpacing: -0.5 }}>PUBLIC POLICY & ADVOCACY DASHBOARD</h1>
             </div>
           </div>
-          <div style={{ fontSize: 12, opacity: 0.7 }}>2026 Kansas Legislative Session · Updated through week of March 9-13</div>
+          <div style={{ fontSize: 12, opacity: 0.7 }}>2026 Kansas Legislative Session · First Adjournment Mar 27 · Veto Session Apr 9</div>
         </div>
       </div>
 
@@ -502,14 +511,15 @@ export default function Dashboard() {
             <SummaryBar />
             <Card style={{ background: C.greenLight, borderColor: C.greenMid }}>
               <div style={{ fontSize: 14, fontWeight: 700, color: C.greenDark, marginBottom: 8, fontFamily: "var(--heading)", display: "flex", alignItems: "center", gap: 8 }}>
-                {Icons.megaphone(C.green, 20)} KEY ACTION ITEMS THIS WEEK (Mar 9-13)
+                {Icons.megaphone(C.green, 20)} POST-SESSION STATUS — VETO WATCH
               </div>
               <ul style={{ margin: 0, padding: "0 0 0 18px", fontSize: 13, color: C.text, lineHeight: 1.9 }}>
-                <li><strong>SB 363</strong> passed Senate, hearing in House Welfare Reform Tue 3/10. This is the big one to watch. Reach out to House Reps.</li>
-                <li><strong>Sub. for HB 2357</strong> hearing in Senate Commerce Fri 3/13. Dalton providing verbal testimony.</li>
-                <li><strong>HB 2504</strong> hearing in Senate Commerce Wed 3/11. Negative bill on source of income restrictions.</li>
-                <li><strong>SB 521</strong> (child care tax credits) and <strong>SB 513</strong> (subsidy payment reform) both getting hearings.</li>
-                <li>Budget conference committee expected to begin. Senate barely passed their version last week.</li>
+                <li><strong>CCR HB 2731 (SB 363 contents)</strong> — Sent to Gov. Kelly. This is the top bill to watch. Would require 142 new DCF positions, $5M/year to implement. Strong veto candidate; override attempt likely. Rally held at Statehouse on 3/13.</li>
+                <li><strong>Sub. for HB 2357</strong> — Passed House 107-9. Had Senate Commerce hearing 3/13 (Dalton testified). Amended: expungement at 3 years (not 2), initial sealing removed. Awaiting confirmation of final disposition.</li>
+                <li><strong>Sen. Sub. for HB 2745</strong> (property tax) — Sent to Governor on slim margin. Expected veto. Property tax was THE unresolved issue and will return during veto session.</li>
+                <li><strong>SB 369 and HB 2454/2768</strong> (rental transparency, multiple payments) — Did not advance past committee. Advocacy continues for next session.</li>
+                <li><strong>HB 2237</strong> (child care tax credit expansion) — KAC testified in support. Check final status.</li>
+                <li>Legislature adjourned Sine Die. 90+ bills sent to Governor. Line-item budget vetoes expected.</li>
               </ul>
             </Card>
             <TestimonySection />
